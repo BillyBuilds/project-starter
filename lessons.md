@@ -24,6 +24,8 @@ idea"), never by name, path or private detail.
   "every song" meant that site's licensed tabs, which can't be copied. The fact check had found the licensing early,
   but it wasn't raised until late. For any "like app X" idea, ask in round 1 whether X's value is its features (which
   can be copied) or its content (which can't), and say what you find the moment you find it.
+- When someone answers "everything", ask or listen for **why**. On a tool that looks after other projects, the reason was
+  "so it can delete old stuff", a whole new job that needed its own round (what it covers, undo, what only exists there).
 
 ## Checking facts
 
@@ -36,6 +38,9 @@ idea"), never by name, path or private detail.
 - "Connect it to Claude" has two shapes: a **custom connector** on the user's own Claude plan (the app is a remote MCP
   server with OAuth; no extra cost, but Claude acts only when they chat, and it needs public HTTPS), or the **API**
   (costs money, but runs by itself). Offer both, with rough costs, as soon as Claude comes up.
+- For an idea about managing Claude chats or projects, look at what **the Claude app's own tools** already do before
+  designing an app. An "overseer AI" needed only a folder of skills, because the app could already open and read chats.
+  Try the read-only tools during the brainstorm, and make the untried ones M1.
 
 ## The folder
 
