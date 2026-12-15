@@ -1,0 +1,10 @@
+{
+  "name": "{{project-name-in-lowercase-with-dashes}}",
+  "private": true,
+  "type": "module",
+  "description": "{{one line}}",
+  "scripts": {
+    "test": "node --test",
+    "serve": "node tools/serve.mjs"
+  }
+}

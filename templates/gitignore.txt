@@ -1,0 +1,14 @@
+# Screenshots and build output
+shots/
+release/
+
+# Secrets and local-only settings (the example file with no real values is kept)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Packages, caches and logs
+node_modules/
+__pycache__/
+*.log

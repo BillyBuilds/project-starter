@@ -1,0 +1,14 @@
+# Private: the user's profile, their project list and brainstorm drafts stay on this computer
+/profile.md
+/projects.md
+/drafts/*
+!/drafts/README.md
+
+# Secrets and local-only settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Packages and logs
+node_modules/
+*.log
