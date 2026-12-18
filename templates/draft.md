@@ -13,7 +13,7 @@ Said back: {{two or three sentences}}
 
 - {{decision}}. Why: {{their reason, if they gave one}}
 
-## Claude's picks ({{USER}} can overrule)
+## Assistant's picks ({{USER}} can overrule)
 
 - {{pick}}. Why: {{reason}}
 

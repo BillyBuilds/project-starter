@@ -6,7 +6,7 @@ Newest at the bottom. One line each, plus why.
 
 - **{{decision}}.** Why: {{reason}}.
 
-## Claude's picks ({{USER}} can overrule any of these)
+## Assistant's picks ({{USER}} can overrule any of these)
 
 - **{{pick}}.** Why: {{reason}}.
 

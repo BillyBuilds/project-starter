@@ -1,3 +1,5 @@
+See `guide/builders.md` for the equivalent Codex and ChatGPT files to include alongside Claude Code.
+
 # What goes in a project folder
 
 The folder's job: a fresh Claude session with no memory of the brainstorm can open it, read `CLAUDE.md` and

@@ -12,7 +12,7 @@ Read the project, but change only this kit.
    - A dropped idea: its draft in `drafts/`.
    - A project folder: `docs/status.md`, the "During the build" part of `docs/decisions.md`, `docs/questions.md`,
      and the feedback notes. The history: `git -C "<folder>" log --reverse --format="%h %ad %s" --date=short`. How
-     the docs changed since the first commit: `git -C "<folder>" diff <first-commit> HEAD --stat -- CLAUDE.md docs .claude`,
+     the docs changed since the first commit: `git -C "<folder>" diff <first-commit> HEAD --stat -- AGENTS.md CLAUDE.md docs .agents .claude`,
      then the diffs that look telling.
 3. **Look for:**
    - things the builder had to add to the docs, or ask about, that the brainstorm could have settled;

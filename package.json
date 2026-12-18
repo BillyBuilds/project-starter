@@ -2,9 +2,10 @@
   "name": "project-starter",
   "private": true,
   "type": "module",
-  "description": "A Claude Code kit that brainstorms an idea with you, then builds a project folder a fresh Claude session can build from.",
+  "description": "Project planning and build handoffs for Claude Code, Codex and ChatGPT.",
   "license": "MIT",
   "scripts": {
+    "chatgpt": "node scripts/chatgpt.mjs",
     "test": "node --test"
   }
 }

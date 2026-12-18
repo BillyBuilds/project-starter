@@ -1,6 +1,6 @@
 ---
 name: new-project
-description: Brainstorm a new project with the user in rounds of questions, then build its project folder (design docs, build plan, tracking docs, skills, tools, tests, local git) so a fresh Claude session can build it milestone by milestone. Also gives an existing project the same setup, and carries on an interview that got cut off. Use when the user has an idea, wants to start or plan a project, or types /new-project.
+description: Brainstorm a new project with the user in rounds of questions, then build its project folder (design docs, build plan, tracking docs, skills, tools, tests, local git) so a fresh build session can build it milestone by milestone. Also gives an existing project the same setup, and carries on an interview that got cut off. Use when the user has an idea, wants to start or plan a project, or types /new-project.
 ---
 
 # New project
@@ -18,7 +18,7 @@ decides the big things. You decide the rest.
 ## 1 · Hear the idea
 
 - If the user hasn't described it yet, ask for the idea in their own words. Say it back in two or three sentences.
-- For an existing project, ask where it is. Then read it (its CLAUDE.md, README, git log, main files) before you ask
+- For an existing project, ask where it is. Then read it (its AGENTS.md, CLAUDE.md, README, git log, main files) before you ask
   anything else.
 - Start the draft: copy `templates/draft.md` to `drafts/<project-name>.md`. From now on, update it after every round.
 
@@ -26,7 +26,7 @@ decides the big things. You decide the rest.
 
 Follow `guide/interviewing.md`, picking questions from `guide/question-bank.md`. Create nothing but the draft.
 Stop when every "must settle" question has an answer, or when the user hands the rest to you. Then decide what's
-left and list it in the draft as Claude's picks.
+left and list it in the draft as your picks.
 
 ## 3 · Check the facts
 
@@ -53,10 +53,12 @@ On one screen, in plain words:
 - the folder's name and location (from `profile.md`), and the model and effort you recommend for building (from
   `profile.md` or `projects.md`).
 
-Then ask one question with AskUserQuestion: build it (recommended), or change something. If they want a change, make
+Then ask one question using a question tool if available, otherwise in chat: build it (recommended), or change something. If they want a change, make
 it and show the shape again.
 
 ## 5 · Build the folder
+
+Follow `guide/builders.md` for all supported builders and their handoff instructions.
 
 - **New folder:** create it in the agreed place. Writing outside this kit may bring up a permission prompt.
 - **Existing folder:** never overwrite anything. If it has no git, back it up first (a dated copy next to it) and say
@@ -78,7 +80,7 @@ Go through `guide/checks.md` line by line. Fix and check again until everything 
 - Add a row to `projects.md`, and any new lesson to `lessons.md` (no private details: it's shared). Run `npm test`
   and commit this kit.
 - Tell the user, briefly: where the folder is; how to start building (a new session in that folder, the model and
-  effort, then `/continue-build`); what M1 will make; and anything still open, with your pick.
+  effort, then the continue-build command for their builder); what M1 will make; and anything still open, with your pick.
 
 ## If the idea is dropped
 

@@ -6,7 +6,7 @@ which is in `.gitignore`, so it never leaves your computer.
 
 ## About me
 
-- **Name:** {{what Claude should call you}}
+- **Name:** {{what the assistant should call you}}
 - **Experience:** {{e.g. "beginner, learning as I build" or "experienced developer"}}
 - **How I like answers:** {{e.g. "short and practical, plain words, a recommendation rather than a menu"}}
 
@@ -20,7 +20,7 @@ which is in `.gitignore`, so it never leaves your computer.
 
 - **New projects:** {{the folder new project folders go in}}
 - **My project list:** {{a file listing my projects that the kit should add a row to, or "none"}}
-- **My own rules for Claude:** {{files such as ~/.claude/CLAUDE.md, or "none"}} (the kit doesn't copy these into
+- **My own assistant rules:** {{files such as ~/.codex/AGENTS.md or ~/.claude/CLAUDE.md, or "none"}} (the kit doesn't copy these into
   projects; it says when a project overrides one)
 - **Starting points I already have:** {{templates or idea notes the kit should reuse, or "none"}}
 

@@ -1,12 +1,12 @@
 # Running the brainstorm
 
-This is the part people enjoy most: shaping an idea by answering questions, with Claude's pick on each one. Do it well.
+This is the part people enjoy most: shaping an idea by answering questions, with the assistant's pick on each one. Do it well.
 
 ## The shape
 
 - **Start with the idea.** If the user only typed `/new-project`, ask for the idea in their own words. Then say it
   back in two or three sentences, so they can correct you before anything else.
-- **Ask in rounds of 1 to 4 questions** with the AskUserQuestion tool. A big project usually takes 4 to 8 rounds.
+- **Ask in rounds of 1 to 4 questions** using a question tool if available, otherwise in chat. A big project usually takes 4 to 8 rounds.
   A small script needs 1 or 2.
 - **Deal-breakers first, then big forks, then the feel, then the scope.** Ask about details only if they change what
   gets built:
@@ -72,5 +72,5 @@ smaller version that avoids it). Never keep designing around a must-have you kno
 ## When to stop
 
 Stop asking when every "must settle" item in `question-bank.md` has an answer, or when the user says something like
-"you figure out the rest". Then decide everything that's left yourself and list it as "Claude's picks (the user can
+"you figure out the rest". Then decide everything that's left yourself and list it as "the assistant's picks (the user can
 overrule)".

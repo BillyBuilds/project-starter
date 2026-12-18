@@ -11,6 +11,8 @@ Go through every line. Fix what fails, then check again.
 
 ## It's complete
 
+- [ ] Verify every builder entry point and skill pair in `guide/builders.md`. Check that each points to the same next step.
+
 - [ ] Every path in the `CLAUDE.md` table exists.
 - [ ] No template leftovers: search the new folder for `{{` and `kit:`. There must be none.
 - [ ] Every skill is at `.claude/skills/<name>/SKILL.md`, with a `name` and a `description` that says when to use it.
